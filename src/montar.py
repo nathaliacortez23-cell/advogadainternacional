@@ -20,3 +20,21 @@ p = re.sub(r'/wp-content/uploads/\d+/\d+/', 'imagens/', b)
 p = re.sub(r'href="/', 'href="https://www.nathaliacortezadv.com/', p)
 css, corpo = p.split('</style>', 1)
 (r/'index.html').write_text((r/'src/moldura.html').read_text().replace('@@CSS@@', css+'</style>').replace('@@CORPO@@', corpo))
+
+# estilo-paginas.css: páginas internas, topo e rodapé. Os desenhos vão embutidos, já animados.
+from urllib.parse import quote
+quadros = '\n'.join(l for l in b.split('\n') if re.match(r'@keyframes nc-(junta|pipa|carimbo|marca|chave|voa|pisca)', l))
+def fundo(svg):
+    svg = svg.replace(' aria-hidden="true"', '').replace('var(--x)', '16px')
+    estilo = f'<style>*{{transform-box:view-box}}{quadros}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>'
+    svg = re.sub(r'<svg([^>]*)>', lambda m: f'<svg xmlns="http://www.w3.org/2000/svg"{m[1]}>{estilo}', svg, count=1)
+    return 'url("data:image/svg+xml,' + quote(svg, safe=" =:/,;.()-!*@") + '")'
+areas = re.findall(r'<svg viewBox="0 0 320 210".*?</svg>', b)
+assert len(areas) == 6
+css = (r/'src/estilo.css').read_text()
+for i, a in enumerate(areas, 1):
+    css = css.replace(f'@@AREA{i}@@', fundo(a))
+css = css.replace('@@CARTA@@', fundo(re.search(r'<svg viewBox="0 0 340 250".*?</svg>', b, re.S)[0]))
+css = css.replace('@@MARCA@@', fundo('<svg viewBox="0 0 38 28"><path d="M2 2h34v24H2zM2 2l17 14L36 2" fill="none" stroke="#FF7657" stroke-width="4" stroke-linejoin="round"/></svg>'))
+assert '@@' not in css and not re.search(r'</?\w', css)
+(r/'estilo-paginas.css').write_text(css)
