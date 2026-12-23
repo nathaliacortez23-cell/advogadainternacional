@@ -1,0 +1,214 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+.nc{--teal:#00535E;--fundo:#06343B;--coral:#FF7657;--rosa:#FBDDD3;--gelo:#D5EBE8;--tinta:#0B2529;font:400 17px/1.55 "Instrument Sans",system-ui,sans-serif;color:var(--tinta);background:#fff}
+.nc *{box-sizing:border-box;min-width:0}
+.nc section{width:100vw;position:relative;left:50%;margin:0 0 0 -50vw;overflow:hidden;padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.nc .w{max-width:1240px;margin:0 auto}
+#nc h1,#nc h2,#nc h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;line-height:1.06;letter-spacing:-.015em;margin:0;color:inherit!important;text-wrap:balance;font-optical-sizing:none;font-variation-settings:"opsz" 20}
+#nc h2{font-size:clamp(33px,4.6vw,58px)!important}
+.nc h3,.nc blockquote,.nc .faixa span{font-optical-sizing:none;font-variation-settings:"opsz" 11}
+#nc h3{font-size:clamp(24px,2.1vw,29px)!important;line-height:1.14}
+#nc p{margin:0;color:inherit!important;font-size:inherit;line-height:1.55}
+.nc a{color:inherit}
+.nc img,.nc svg{display:block;max-width:100%}
+.nc a:focus-visible,.nc button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.nc .btn{display:inline-block;background:var(--coral);color:var(--tinta);font-weight:600;text-decoration:none;padding:16px 26px;border-radius:4px;transition:transform .2s,background .2s}
+.nc .btn:hover{transform:translateY(-3px);background:#ff8f75}
+.nc .lk{font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--coral)}
+.nc .topo{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.nc .topo p{max-width:400px}
+.nc .hero{background:var(--teal);color:#fff;padding-block:0}
+.nc .hero .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:min(700px,calc(100vh - 90px))}
+.nc .hero .t{align-self:center;padding:56px 6% 56px 0;display:grid;gap:24px}
+#nc .hero h1{font-size:clamp(38px,5vw,68px)!important}
+#nc .hero .t>p{font-size:18px;max-width:540px;color:#E3F1EF!important}
+.nc .hero .a{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.nc .hero small{font-size:15px;color:#BFDEDA}
+.nc .foto{position:relative;margin-right:calc(-1*max(5vw,20px,(100vw - 1240px)/2));overflow:hidden}
+.nc .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;animation:nc-zoom 16s ease-in-out infinite alternate}
+.nc .selo{position:absolute;left:24px;bottom:24px;width:138px;height:138px;border-radius:50%;background:var(--coral);color:var(--tinta)}
+.nc .selo g{transform-origin:70px 70px;animation:nc-gira 26s linear infinite}
+.nc .faixa{background:var(--coral);color:var(--tinta);padding:18px 0}
+.nc .faixa div{display:flex;width:max-content;animation:nc-corre 48s linear infinite}
+.nc .faixa:hover div{animation-play-state:paused}
+.nc .faixa span{font:600 21px/1.2 "Bodoni Moda",Georgia,serif;font-variation-settings:"opsz" 11;white-space:nowrap;padding-right:28px}
+.nc .faixa span::after{content:"";display:inline-block;width:26px;height:2px;background:currentColor;vertical-align:middle;margin-left:28px}
+.nc .mapa{background:var(--fundo);color:#fff;padding-bottom:clamp(40px,5vw,72px)}
+.nc .mapa .topo{margin-bottom:24px}
+.nc .cid{display:flex;flex-wrap:wrap;gap:8px}
+.nc .cid button{font:500 16px/1 "Instrument Sans",sans-serif;color:#fff;background:none;border:1px solid #4C7A80;border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer;transition:background .2s}
+.nc .cid button:hover{background:#0D4A53}
+.nc .cid button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:var(--tinta);font-weight:600}
+.nc .mapa svg{width:100%;overflow:visible;margin-top:12px}
+.nc .hora{display:flex;flex-wrap:wrap;gap:8px 56px;align-items:end;font-variant-numeric:tabular-nums}
+.nc .hora b{font-optical-sizing:none;display:block;font:600 clamp(40px,5.4vw,68px)/1.05 "Bodoni Moda",Georgia,serif;font-variant-numeric:lining-nums tabular-nums;font-variation-settings:"opsz" 20}
+#nc .hora p{max-width:430px;padding-bottom:8px;color:#CFE4E2!important}
+.nc #nc-arco{stroke-dasharray:1;animation:nc-traco 1.5s ease-out both}
+.nc .pulso{transform-box:fill-box;transform-origin:center;animation:nc-pulso 2.4s ease-out infinite}
+.nc .areas{padding-inline:0;padding-bottom:0}
+.nc .areas .topo{max-width:none;padding-inline:max(5vw,20px,(100vw - 1240px)/2)}
+.nc .gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.nc .gr a{display:flex;flex-direction:column;text-decoration:none;padding:clamp(24px,2.8vw,44px);gap:12px;background:var(--c);color:var(--t,var(--tinta))}
+.nc .gr svg{width:100%;height:210px;margin-bottom:14px;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
+.nc .gr a:hover svg{transform:translateY(-8px) scale(1.04)}
+.nc .gr b{margin-top:auto;padding-top:8px;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.nc .gr *{transform-box:view-box}
+.nc .rota{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-top:92px}
+.nc .rota::before{content:"";position:absolute;left:0;right:0;top:40px;border-top:3px dashed var(--teal)}
+.nc .rota>div{position:relative}
+.nc .rota>div::before{content:"";position:absolute;top:-62px;left:0;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--teal)}
+#nc .rota h3{margin-bottom:10px}
+.nc .carta{position:absolute;top:14px;left:0;width:76px;z-index:1;animation:nc-carta 12s ease-in-out infinite}
+.nc .voz{background:var(--rosa)}
+.nc .vz{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(36px,5vw,80px)}
+.nc .vz>div{display:grid;gap:40px;align-content:space-between}
+.nc figure{margin:0}
+.nc blockquote{margin:0 0 16px;padding:0;border:0;font:500 clamp(23px,2.2vw,30px)/1.25 "Bodoni Moda",Georgia,serif;font-variation-settings:"opsz" 11;color:inherit}
+.nc .vz>figure blockquote{font-variation-settings:"opsz" 20;font-size:clamp(34px,5vw,66px);line-height:1.08;letter-spacing:-.015em}
+.nc .voz figcaption{font-size:16px}
+.nc .art a{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 48px;gap:8px 40px;align-items:center;text-decoration:none;padding:30px 0;border-top:2px solid var(--tinta);transition:padding .35s,background .35s,color .35s}
+.nc .art a:last-child{border-bottom:2px solid var(--tinta)}
+.nc .art a:hover{background:var(--teal);color:#fff;padding-inline:28px}
+.nc .art svg{transition:transform .35s}
+.nc .art a:hover svg{transform:translateX(8px)}
+.nc .sobre{background:var(--gelo)}
+.nc .sb{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.nc .sb>img{width:100%;height:auto;aspect-ratio:480/535;object-fit:cover}
+.nc .sb>div{display:grid;gap:22px;justify-items:start}
+#nc .sb h2{font-size:clamp(31px,3.7vw,48px)!important}
+.nc .sb ul{list-style:none;margin:0;padding:0;width:100%}
+.nc .sb li{margin:0;padding:12px 0;border-top:1px solid #7FB0AD}
+.nc .fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(64px,7vw,104px);align-items:start}
+.nc .fotos figure{background:#fff;padding:12px 12px 18px;box-shadow:0 10px 24px #0b25292e;transform:rotate(var(--r));transition:transform .4s cubic-bezier(.2,.9,.3,1.2)}
+.nc .fotos figure:hover{transform:rotate(0) translateY(-10px)}
+.nc .fotos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.nc .fotos figcaption{font-size:15px;line-height:1.4;padding:14px 4px 0}
+.nc .fim{background:var(--teal);color:#fff}
+.nc .fim .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:40px;align-items:center}
+#nc .fim h2{margin-bottom:18px}
+#nc .fim p{max-width:520px;margin-bottom:30px;font-size:18px}
+@keyframes nc-zoom{to{transform:scale(1.07)}}
+@keyframes nc-gira{to{transform:rotate(360deg)}}
+@keyframes nc-corre{to{transform:translateX(-50%)}}
+@keyframes nc-traco{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes nc-pulso{from{transform:scale(1);opacity:.9}to{transform:scale(4);opacity:0}}
+@keyframes nc-carta{0%,6%{left:0;transform:rotate(-6deg)}28%,40%{left:35%;transform:rotate(5deg)}62%,76%{left:70%;transform:rotate(-4deg)}94%,100%{left:calc(100% - 76px);transform:rotate(4deg)}}
+@keyframes nc-junta{0%,100%{transform:translateX(0)}50%{transform:translateX(var(--x))}}
+@keyframes nc-pipa{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+@keyframes nc-carimbo{0%,45%,100%{transform:translateY(-34px)}58%,72%{transform:translateY(0)}}
+@keyframes nc-marca{0%,58%{opacity:0}60%,96%{opacity:1}100%{opacity:0}}
+@keyframes nc-chave{0%,55%,100%{transform:rotate(0)}70%,85%{transform:rotate(-24deg)}}
+@keyframes nc-voa{from{transform:translate(-46px,16px)}to{transform:translate(46px,-16px)}}
+@keyframes nc-pisca{0%,60%,100%{opacity:1}70%,85%{opacity:.25}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.nc .sobe{animation:nc-sobe linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}}
+@keyframes nc-sobe{from{transform:translateY(56px)}to{transform:none}}
+@media(max-width:900px){
+.nc .gr{grid-template-columns:repeat(2,minmax(0,1fr))}
+.nc .hero .t{padding-right:28px}}
+@media(max-width:640px){
+.nc .hero .w,.nc .gr,.nc .vz,.nc .sb,.nc .fim .w,.nc .rota{grid-template-columns:minmax(0,1fr)}
+.nc .hero .t{padding:44px 0 36px}
+.nc .foto{height:112vw;margin-inline:-20px}
+.nc .foto{margin-inline:calc(-1*max(5vw,20px))}
+.nc .gr svg{height:180px}
+.nc .rota{padding:0 0 0 58px;gap:44px}
+.nc .rota::before{left:10px;right:auto;top:8px;bottom:0;border-top:0;border-left:3px dashed var(--teal)}
+.nc .rota>div::before{left:-58px;top:4px}
+.nc .carta{width:46px;left:-11px;animation-name:nc-desce}
+.nc .art a{grid-template-columns:minmax(0,1fr) 40px;padding:24px 0}
+.nc .art span{grid-row:2}.nc .art svg{grid-area:1/2/3/3}
+.nc .fotos{grid-template-columns:minmax(0,1fr);max-width:340px;margin-inline:auto}
+.nc .fim svg{max-width:240px}}
+@keyframes nc-desce{0%,8%{top:0}45%,55%{top:42%}92%,100%{top:86%}}
+@media(prefers-reduced-motion:reduce){.nc *,.nc *::before,.nc *::after{animation:none!important;transition:none!important}.nc .faixa div{width:auto}.nc #nc-viagem{display:none}}
+</style>
+<div class="nc" id="nc">
+<section class="hero"><div class="w">
+<div class="t">
+<h1>Advocacia internacional para brasileiros no exterior</h1>
+<p>Divórcio, guarda, inventário, homologação de sentença estrangeira e nacionalidade. Você resolve suas questões no Brasil sem sair do país onde mora, com atendimento 100% online em português, inglês e espanhol.</p>
+<div class="a"><a class="btn" href="https://wa.me/31615712044">Fale comigo no WhatsApp</a><a class="lk" href="#areas">Ver áreas de atuação</a></div>
+<small>Nathalia Cortez, advogada brasileira em Amsterdã. OAB/SP 456.446. Nota 5,0 em 15 avaliações no Google.</small>
+</div>
+<div class="foto"><img src="/wp-content/uploads/2026/03/IMG_2212.jpg" width="1066" height="1600" fetchpriority="high" alt="Nathalia Cortez, advogada brasileira em Amsterdã">
+<svg class="selo" viewBox="0 0 140 140" aria-hidden="true"><defs><path id="nc-volta" d="M70 70m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs><g><text font-family="Instrument Sans,sans-serif" font-size="14.5" font-weight="600" fill="currentColor"><textPath href="#nc-volta" textLength="312">Amsterdã para o Brasil, do Brasil para o mundo,</textPath></text></g><path d="M44 57h52v32H44zM44 57l26 19 26-19" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div>
+</div></section>
+<section class="faixa" aria-hidden="true"><div><span>Divórcio no consulado</span><span>Homologação no STJ</span><span>Apostilamento</span><span>Autorização de viagem</span><span>Inventário à distância</span><span>Pensão entre países</span><span>Procuração online</span><span>Registro de filho nascido fora</span><span>Voo cancelado</span><span>Nacionalidade</span><span>Divórcio no consulado</span><span>Homologação no STJ</span><span>Apostilamento</span><span>Autorização de viagem</span><span>Inventário à distância</span><span>Pensão entre países</span><span>Procuração online</span><span>Registro de filho nascido fora</span><span>Voo cancelado</span><span>Nacionalidade</span></div></section>
+<section class="mapa"><div class="w">
+<div class="topo"><h2>De onde você fala comigo?</h2><p>O atendimento é 100% online, de qualquer país. Escolha a sua cidade.</p></div>
+<div class="cid" id="nc-cid"><button type="button" aria-pressed="true">Amsterdã</button><button type="button" aria-pressed="false">Lisboa</button><button type="button" aria-pressed="false">Londres</button><button type="button" aria-pressed="false">Berlim</button><button type="button" aria-pressed="false">Milão</button><button type="button" aria-pressed="false">Nova York</button><button type="button" aria-pressed="false">Toronto</button><button type="button" aria-pressed="false">Buenos Aires</button><button type="button" aria-pressed="false">Dubai</button><button type="button" aria-pressed="false">Tóquio</button><button type="button" aria-pressed="false">Sydney</button></div>
+<svg viewBox="60 20 880 470" role="img" aria-label="Mapa-múndi ligando o Brasil à cidade escolhida">
+<path d="M247.5 49h0M280.5 49h0M291.5 49h0M302.5 49h0M313.5 49h0M368.5 49h0M379.5 49h0M390.5 49h0M401.5 49h0M412.5 49h0M423.5 49h0M434.5 49h0M599.5 49h0M665.5 49h0M676.5 49h0M687.5 49h0M698.5 49h0M709.5 49h0M775.5 49h0M786.5 49h0M220 58h0M231 58h0M242 58h0M253 58h0M275 58h0M297 58h0M308 58h0M319 58h0M374 58h0M385 58h0M396 58h0M407 58h0M418 58h0M429 58h0M594 58h0M627 58h0M638 58h0M649 58h0M660 58h0M671 58h0M682 58h0M693 58h0M704 58h0M715 58h0M726 58h0M737 58h0M748 58h0M770 58h0M781 58h0M792 58h0M803 58h0M82.5 68h0M115.5 68h0M126.5 68h0M137.5 68h0M148.5 68h0M159.5 68h0M170.5 68h0M181.5 68h0M192.5 68h0M203.5 68h0M214.5 68h0M247.5 68h0M269.5 68h0M280.5 68h0M291.5 68h0M313.5 68h0M324.5 68h0M368.5 68h0M379.5 68h0M390.5 68h0M401.5 68h0M522.5 68h0M533.5 68h0M544.5 68h0M555.5 68h0M566.5 68h0M599.5 68h0M610.5 68h0M621.5 68h0M632.5 68h0M654.5 68h0M665.5 68h0M676.5 68h0M687.5 68h0M698.5 68h0M709.5 68h0M720.5 68h0M731.5 68h0M742.5 68h0M753.5 68h0M764.5 68h0M775.5 68h0M786.5 68h0M797.5 68h0M808.5 68h0M819.5 68h0M830.5 68h0M841.5 68h0M852.5 68h0M863.5 68h0M874.5 68h0M110 77h0M121 77h0M132 77h0M143 77h0M154 77h0M165 77h0M176 77h0M187 77h0M198 77h0M209 77h0M220 77h0M231 77h0M242 77h0M253 77h0M264 77h0M275 77h0M286 77h0M308 77h0M319 77h0M363 77h0M374 77h0M385 77h0M429 77h0M440 77h0M506 77h0M517 77h0M528 77h0M539 77h0M550 77h0M572 77h0M583 77h0M594 77h0M605 77h0M616 77h0M627 77h0M638 77h0M649 77h0M660 77h0M671 77h0M682 77h0M693 77h0M704 77h0M715 77h0M726 77h0M737 77h0M748 77h0M759 77h0M770 77h0M781 77h0M792 77h0M803 77h0M814 77h0M825 77h0M836 77h0M847 77h0M858 77h0M869 77h0M880 77h0M93.5 87h0M104.5 87h0M115.5 87h0M126.5 87h0M137.5 87h0M148.5 87h0M159.5 87h0M170.5 87h0M181.5 87h0M192.5 87h0M203.5 87h0M214.5 87h0M225.5 87h0M236.5 87h0M247.5 87h0M258.5 87h0M302.5 87h0M368.5 87h0M379.5 87h0M500.5 87h0M511.5 87h0M533.5 87h0M544.5 87h0M555.5 87h0M566.5 87h0M577.5 87h0M588.5 87h0M599.5 87h0M610.5 87h0M621.5 87h0M632.5 87h0M643.5 87h0M654.5 87h0M665.5 87h0M676.5 87h0M687.5 87h0M698.5 87h0M709.5 87h0M720.5 87h0M731.5 87h0M742.5 87h0M753.5 87h0M764.5 87h0M775.5 87h0M786.5 87h0M797.5 87h0M808.5 87h0M819.5 87h0M830.5 87h0M841.5 87h0M863.5 87h0M874.5 87h0M110 97h0M154 97h0M165 97h0M176 97h0M187 97h0M198 97h0M209 97h0M220 97h0M231 97h0M242 97h0M253 97h0M297 97h0M308 97h0M319 97h0M517 97h0M539 97h0M550 97h0M561 97h0M572 97h0M583 97h0M594 97h0M605 97h0M616 97h0M627 97h0M638 97h0M649 97h0M660 97h0M671 97h0M682 97h0M693 97h0M704 97h0M715 97h0M726 97h0M737 97h0M748 97h0M759 97h0M770 97h0M781 97h0M792 97h0M803 97h0M814 97h0M82.5 106h0M159.5 106h0M170.5 106h0M181.5 106h0M192.5 106h0M203.5 106h0M214.5 106h0M225.5 106h0M236.5 106h0M247.5 106h0M258.5 106h0M269.5 106h0M291.5 106h0M302.5 106h0M313.5 106h0M324.5 106h0M500.5 106h0M533.5 106h0M544.5 106h0M555.5 106h0M566.5 106h0M577.5 106h0M588.5 106h0M599.5 106h0M610.5 106h0M621.5 106h0M632.5 106h0M643.5 106h0M654.5 106h0M665.5 106h0M676.5 106h0M687.5 106h0M698.5 106h0M709.5 106h0M720.5 106h0M731.5 106h0M742.5 106h0M753.5 106h0M764.5 106h0M775.5 106h0M786.5 106h0M797.5 106h0M808.5 106h0M863.5 106h0M874.5 106h0M165 116h0M176 116h0M187 116h0M198 116h0M209 116h0M220 116h0M231 116h0M242 116h0M253 116h0M264 116h0M275 116h0M286 116h0M297 116h0M308 116h0M319 116h0M330 116h0M341 116h0M462 116h0M473 116h0M495 116h0M506 116h0M517 116h0M528 116h0M539 116h0M550 116h0M561 116h0M572 116h0M583 116h0M594 116h0M605 116h0M616 116h0M627 116h0M638 116h0M649 116h0M660 116h0M671 116h0M682 116h0M693 116h0M704 116h0M715 116h0M726 116h0M737 116h0M748 116h0M759 116h0M770 116h0M781 116h0M792 116h0M803 116h0M814 116h0M825 116h0M836 116h0M159.5 125h0M170.5 125h0M181.5 125h0M192.5 125h0M203.5 125h0M214.5 125h0M225.5 125h0M236.5 125h0M247.5 125h0M258.5 125h0M269.5 125h0M280.5 125h0M291.5 125h0M302.5 125h0M335.5 125h0M478.5 125h0M489.5 125h0M500.5 125h0M511.5 125h0M522.5 125h0M533.5 125h0M544.5 125h0M555.5 125h0M566.5 125h0M577.5 125h0M588.5 125h0M599.5 125h0M610.5 125h0M621.5 125h0M632.5 125h0M643.5 125h0M654.5 125h0M665.5 125h0M676.5 125h0M687.5 125h0M698.5 125h0M709.5 125h0M720.5 125h0M731.5 125h0M742.5 125h0M753.5 125h0M764.5 125h0M775.5 125h0M786.5 125h0M797.5 125h0M808.5 125h0M819.5 125h0M830.5 125h0M841.5 125h0M165 135h0M176 135h0M187 135h0M198 135h0M209 135h0M220 135h0M231 135h0M242 135h0M253 135h0M264 135h0M275 135h0M286 135h0M297 135h0M308 135h0M319 135h0M484 135h0M495 135h0M506 135h0M517 135h0M528 135h0M539 135h0M550 135h0M583 135h0M594 135h0M605 135h0M627 135h0M638 135h0M649 135h0M660 135h0M671 135h0M682 135h0M693 135h0M704 135h0M715 135h0M726 135h0M737 135h0M748 135h0M759 135h0M770 135h0M781 135h0M792 135h0M803 135h0M814 135h0M825 135h0M836 135h0M847 135h0M159.5 144h0M170.5 144h0M181.5 144h0M192.5 144h0M203.5 144h0M214.5 144h0M225.5 144h0M236.5 144h0M247.5 144h0M258.5 144h0M269.5 144h0M280.5 144h0M291.5 144h0M467.5 144h0M478.5 144h0M489.5 144h0M511.5 144h0M522.5 144h0M533.5 144h0M544.5 144h0M588.5 144h0M599.5 144h0M621.5 144h0M632.5 144h0M643.5 144h0M654.5 144h0M665.5 144h0M676.5 144h0M687.5 144h0M698.5 144h0M709.5 144h0M720.5 144h0M731.5 144h0M742.5 144h0M753.5 144h0M764.5 144h0M775.5 144h0M786.5 144h0M797.5 144h0M808.5 144h0M819.5 144h0M830.5 144h0M852.5 144h0M154 154h0M165 154h0M176 154h0M187 154h0M198 154h0M209 154h0M220 154h0M231 154h0M242 154h0M253 154h0M264 154h0M275 154h0M462 154h0M473 154h0M539 154h0M550 154h0M561 154h0M572 154h0M583 154h0M594 154h0M605 154h0M627 154h0M638 154h0M649 154h0M660 154h0M671 154h0M682 154h0M693 154h0M704 154h0M715 154h0M726 154h0M737 154h0M748 154h0M759 154h0M770 154h0M781 154h0M792 154h0M814 154h0M159.5 164h0M170.5 164h0M181.5 164h0M192.5 164h0M203.5 164h0M214.5 164h0M225.5 164h0M236.5 164h0M247.5 164h0M258.5 164h0M269.5 164h0M456.5 164h0M467.5 164h0M544.5 164h0M555.5 164h0M566.5 164h0M577.5 164h0M588.5 164h0M599.5 164h0M610.5 164h0M632.5 164h0M643.5 164h0M654.5 164h0M665.5 164h0M676.5 164h0M687.5 164h0M698.5 164h0M709.5 164h0M720.5 164h0M731.5 164h0M742.5 164h0M753.5 164h0M764.5 164h0M775.5 164h0M786.5 164h0M797.5 164h0M819.5 164h0M154 173h0M165 173h0M176 173h0M187 173h0M198 173h0M209 173h0M220 173h0M231 173h0M242 173h0M253 173h0M264 173h0M473 173h0M484 173h0M495 173h0M506 173h0M583 173h0M594 173h0M605 173h0M616 173h0M627 173h0M638 173h0M649 173h0M660 173h0M671 173h0M682 173h0M693 173h0M704 173h0M715 173h0M726 173h0M737 173h0M748 173h0M759 173h0M770 173h0M781 173h0M792 173h0M803 173h0M825 173h0M847 173h0M858 173h0M159.5 183h0M170.5 183h0M181.5 183h0M192.5 183h0M203.5 183h0M214.5 183h0M225.5 183h0M236.5 183h0M247.5 183h0M456.5 183h0M467.5 183h0M478.5 183h0M489.5 183h0M500.5 183h0M511.5 183h0M544.5 183h0M577.5 183h0M588.5 183h0M599.5 183h0M610.5 183h0M621.5 183h0M632.5 183h0M643.5 183h0M654.5 183h0M665.5 183h0M676.5 183h0M687.5 183h0M698.5 183h0M709.5 183h0M720.5 183h0M731.5 183h0M742.5 183h0M753.5 183h0M764.5 183h0M775.5 183h0M786.5 183h0M797.5 183h0M808.5 183h0M176 192h0M187 192h0M198 192h0M209 192h0M253 192h0M462 192h0M473 192h0M484 192h0M495 192h0M506 192h0M517 192h0M528 192h0M539 192h0M550 192h0M561 192h0M572 192h0M583 192h0M594 192h0M605 192h0M627 192h0M638 192h0M649 192h0M660 192h0M671 192h0M682 192h0M693 192h0M704 192h0M715 192h0M726 192h0M737 192h0M748 192h0M759 192h0M770 192h0M781 192h0M792 192h0M803 192h0M814 192h0M181.5 202h0M192.5 202h0M203.5 202h0M445.5 202h0M456.5 202h0M467.5 202h0M478.5 202h0M489.5 202h0M500.5 202h0M511.5 202h0M522.5 202h0M533.5 202h0M544.5 202h0M555.5 202h0M566.5 202h0M588.5 202h0M599.5 202h0M610.5 202h0M643.5 202h0M654.5 202h0M665.5 202h0M676.5 202h0M687.5 202h0M698.5 202h0M709.5 202h0M720.5 202h0M731.5 202h0M742.5 202h0M753.5 202h0M764.5 202h0M775.5 202h0M786.5 202h0M797.5 202h0M808.5 202h0M187 211h0M198 211h0M440 211h0M451 211h0M462 211h0M473 211h0M484 211h0M495 211h0M506 211h0M517 211h0M528 211h0M539 211h0M550 211h0M561 211h0M572 211h0M594 211h0M605 211h0M616 211h0M627 211h0M638 211h0M682 211h0M693 211h0M704 211h0M715 211h0M726 211h0M737 211h0M748 211h0M759 211h0M770 211h0M781 211h0M792 211h0M803 211h0M192.5 221h0M203.5 221h0M225.5 221h0M434.5 221h0M445.5 221h0M456.5 221h0M467.5 221h0M478.5 221h0M489.5 221h0M500.5 221h0M511.5 221h0M522.5 221h0M533.5 221h0M544.5 221h0M555.5 221h0M566.5 221h0M577.5 221h0M599.5 221h0M610.5 221h0M621.5 221h0M632.5 221h0M643.5 221h0M687.5 221h0M698.5 221h0M709.5 221h0M720.5 221h0M742.5 221h0M753.5 221h0M764.5 221h0M775.5 221h0M198 231h0M209 231h0M220 231h0M440 231h0M451 231h0M462 231h0M473 231h0M484 231h0M495 231h0M506 231h0M517 231h0M528 231h0M539 231h0M550 231h0M561 231h0M572 231h0M583 231h0M605 231h0M616 231h0M627 231h0M693 231h0M704 231h0M715 231h0M759 231h0M770 231h0M781 231h0M825 231h0M225.5 240h0M236.5 240h0M434.5 240h0M445.5 240h0M456.5 240h0M467.5 240h0M478.5 240h0M489.5 240h0M500.5 240h0M511.5 240h0M522.5 240h0M533.5 240h0M544.5 240h0M555.5 240h0M566.5 240h0M577.5 240h0M588.5 240h0M610.5 240h0M621.5 240h0M698.5 240h0M764.5 240h0M775.5 240h0M786.5 240h0M275 250h0M440 250h0M451 250h0M462 250h0M473 250h0M484 250h0M495 250h0M506 250h0M517 250h0M528 250h0M539 250h0M550 250h0M561 250h0M572 250h0M583 250h0M594 250h0M704 250h0M781 250h0M792 250h0M269.5 259h0M280.5 259h0M291.5 259h0M302.5 259h0M445.5 259h0M456.5 259h0M467.5 259h0M478.5 259h0M489.5 259h0M500.5 259h0M511.5 259h0M522.5 259h0M533.5 259h0M544.5 259h0M555.5 259h0M566.5 259h0M577.5 259h0M588.5 259h0M599.5 259h0M610.5 259h0M621.5 259h0M764.5 259h0M819.5 259h0M841.5 259h0M264 269h0M275 269h0M286 269h0M297 269h0M308 269h0M451 269h0M462 269h0M473 269h0M484 269h0M495 269h0M506 269h0M517 269h0M528 269h0M539 269h0M550 269h0M561 269h0M572 269h0M583 269h0M594 269h0M605 269h0M616 269h0M770 269h0M258.5 278h0M269.5 278h0M280.5 278h0M291.5 278h0M302.5 278h0M313.5 278h0M324.5 278h0M511.5 278h0M522.5 278h0M533.5 278h0M544.5 278h0M555.5 278h0M566.5 278h0M577.5 278h0M588.5 278h0M599.5 278h0M610.5 278h0M764.5 278h0M775.5 278h0M808.5 278h0M253 288h0M264 288h0M275 288h0M286 288h0M297 288h0M308 288h0M319 288h0M330 288h0M517 288h0M528 288h0M539 288h0M550 288h0M561 288h0M572 288h0M583 288h0M594 288h0M605 288h0M770 288h0M803 288h0M814 288h0M836 288h0M247.5 298h0M258.5 298h0M269.5 298h0M280.5 298h0M291.5 298h0M302.5 298h0M313.5 298h0M324.5 298h0M335.5 298h0M346.5 298h0M511.5 298h0M522.5 298h0M533.5 298h0M544.5 298h0M555.5 298h0M566.5 298h0M577.5 298h0M588.5 298h0M775.5 298h0M808.5 298h0M830.5 298h0M874.5 298h0M253 307h0M264 307h0M275 307h0M286 307h0M297 307h0M308 307h0M319 307h0M330 307h0M341 307h0M352 307h0M363 307h0M374 307h0M517 307h0M528 307h0M539 307h0M550 307h0M561 307h0M572 307h0M583 307h0M781 307h0M825 307h0M880 307h0M891 307h0M913 307h0M258.5 317h0M269.5 317h0M280.5 317h0M291.5 317h0M302.5 317h0M313.5 317h0M324.5 317h0M335.5 317h0M346.5 317h0M357.5 317h0M368.5 317h0M379.5 317h0M522.5 317h0M533.5 317h0M544.5 317h0M555.5 317h0M566.5 317h0M577.5 317h0M588.5 317h0M797.5 317h0M808.5 317h0M885.5 317h0M264 326h0M275 326h0M286 326h0M297 326h0M308 326h0M319 326h0M330 326h0M341 326h0M352 326h0M363 326h0M374 326h0M528 326h0M539 326h0M550 326h0M561 326h0M572 326h0M583 326h0M594 326h0M269.5 336h0M280.5 336h0M291.5 336h0M302.5 336h0M313.5 336h0M324.5 336h0M335.5 336h0M346.5 336h0M357.5 336h0M368.5 336h0M522.5 336h0M533.5 336h0M544.5 336h0M555.5 336h0M566.5 336h0M577.5 336h0M588.5 336h0M621.5 336h0M852.5 336h0M863.5 336h0M885.5 336h0M275 345h0M286 345h0M297 345h0M308 345h0M319 345h0M330 345h0M341 345h0M352 345h0M363 345h0M517 345h0M528 345h0M539 345h0M550 345h0M561 345h0M572 345h0M583 345h0M616 345h0M836 345h0M847 345h0M858 345h0M869 345h0M891 345h0M990 345h0M291.5 355h0M302.5 355h0M313.5 355h0M324.5 355h0M335.5 355h0M346.5 355h0M357.5 355h0M522.5 355h0M533.5 355h0M544.5 355h0M555.5 355h0M566.5 355h0M577.5 355h0M610.5 355h0M830.5 355h0M841.5 355h0M852.5 355h0M863.5 355h0M874.5 355h0M885.5 355h0M896.5 355h0M286 365h0M297 365h0M308 365h0M319 365h0M330 365h0M341 365h0M352 365h0M528 365h0M539 365h0M550 365h0M561 365h0M572 365h0M605 365h0M803 365h0M814 365h0M825 365h0M836 365h0M847 365h0M858 365h0M869 365h0M880 365h0M891 365h0M902 365h0M291.5 374h0M302.5 374h0M313.5 374h0M324.5 374h0M335.5 374h0M522.5 374h0M533.5 374h0M544.5 374h0M555.5 374h0M566.5 374h0M808.5 374h0M819.5 374h0M830.5 374h0M841.5 374h0M852.5 374h0M863.5 374h0M874.5 374h0M885.5 374h0M896.5 374h0M907.5 374h0M286 384h0M297 384h0M308 384h0M319 384h0M330 384h0M341 384h0M528 384h0M539 384h0M550 384h0M561 384h0M803 384h0M814 384h0M825 384h0M836 384h0M847 384h0M858 384h0M869 384h0M880 384h0M891 384h0M902 384h0M291.5 393h0M302.5 393h0M313.5 393h0M324.5 393h0M335.5 393h0M533.5 393h0M544.5 393h0M555.5 393h0M808.5 393h0M819.5 393h0M830.5 393h0M841.5 393h0M852.5 393h0M863.5 393h0M874.5 393h0M885.5 393h0M896.5 393h0M286 403h0M297 403h0M308 403h0M319 403h0M330 403h0M539 403h0M550 403h0M803 403h0M814 403h0M858 403h0M869 403h0M880 403h0M891 403h0M291.5 412h0M302.5 412h0M313.5 412h0M324.5 412h0M863.5 412h0M874.5 412h0M885.5 412h0M951.5 412h0M286 422h0M297 422h0M308 422h0M946 422h0M291.5 432h0M302.5 432h0M863.5 432h0M297 441h0M924 441h0M291.5 451h0M302.5 451h0M297 460h0M302.5 470h0M313.5 470h0" stroke="#2F6A71" stroke-width="5.6" stroke-linecap="round" fill="none"/>
+<path id="nc-arco" pathLength="1" d="M349 369Q360 130 492 115" stroke="#FF7657" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<circle class="pulso" cx="349" cy="369" r="6" fill="#fff"/><circle cx="349" cy="369" r="7" fill="#fff"/>
+<circle class="pulso" id="nc-p1" cx="492" cy="115" r="6" fill="#FF7657"/><circle id="nc-p2" cx="492" cy="115" r="7" fill="#FF7657"/>
+<g id="nc-viagem"><g><path d="M-13-9h26V9h-26z" fill="#fff"/><path d="M-13-9L0 2 13-9" fill="none" stroke="#06343B" stroke-width="2"/></g><animateMotion id="nc-mov" dur="4.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .3 1" path="M349 369Q360 130 492 115"/></g>
+</svg>
+<div class="hora" id="nc-hora" hidden><div><span id="nc-n">Amsterdã</span><b id="nc-h1">00:00</b></div><div><span>Brasília</span><b id="nc-h2">00:00</b></div><p id="nc-d"></p></div>
+</div></section>
+<section id="areas" class="areas">
+<div class="w topo"><h2>Como posso ajudar você</h2><p>Quando o caso exige atuação em tribunais de outros países, trabalho junto com advogados locais parceiros.</p></div>
+<div class="gr">
+<a href="/divorcio-internacional/" style="--c:#FBDDD3"><svg viewBox="0 0 320 210" aria-hidden="true"><g fill="none" stroke-width="17"><circle cx="128" cy="112" r="58" stroke="#00535E" style="--x:-16px;animation:nc-junta 7s ease-in-out infinite"/><g style="--x:16px;animation:nc-junta 7s ease-in-out infinite"><circle cx="196" cy="112" r="58" stroke="#FF7657"/><path d="M196 34l17 15-17 19-17-19z" fill="#fff" stroke="#0B2529" stroke-width="4" stroke-linejoin="round"/></g></g></svg><h3>Divórcio e família internacional</h3><p>Divórcio online, no consulado ou na Justiça; casamento feito no exterior; pacto antenupcial e regime de bens.</p><b>Saiba mais</b></a>
+<a href="/guarda-internacional-de-filhos/" style="--c:#00535E;--t:#fff"><svg viewBox="0 0 320 210" aria-hidden="true"><g style="transform-origin:96px 196px;animation:nc-pipa 6s ease-in-out infinite"><path d="M96 170Q150 150 222 62" fill="none" stroke="#D5EBE8" stroke-width="2.5"/><path d="M222 6l40 44-40 60-40-60z" fill="#FF7657"/><path d="M222 6l40 44h-80z" fill="#FBDDD3"/><path d="M222 110q14 16 0 30t4 30" fill="none" stroke="#FBDDD3" stroke-width="4"/></g><path d="M20 206q0-70 38-70t38 70z" fill="#D5EBE8"/><circle cx="58" cy="112" r="22" fill="#FBDDD3"/><path d="M84 206q0-44 24-44t24 44z" fill="#FF7657"/><circle cx="108" cy="146" r="16" fill="#FBDDD3"/></svg><h3>Filhos: guarda, pensão e viagens</h3><p>Guarda internacional, pensão alimentícia entre países, autorização de viagem e subtração internacional.</p><b>Saiba mais</b></a>
+<a href="/homologacao-de-sentenca-estrangeira/" style="--c:#D5EBE8"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M70 22h124l30 30v158H70z" fill="#fff"/><path d="M194 22v30h30z" fill="#7FB0AD"/><path d="M92 66h78M92 86h108M92 106h108M92 126h60" stroke="#7FB0AD" stroke-width="6" stroke-linecap="round"/><g style="animation:nc-marca 5s infinite" fill="none" stroke="#C93A1B" stroke-width="5"><circle cx="196" cy="162" r="27"/><path d="M184 162l9 9 16-18"/></g><g style="animation:nc-carimbo 5s ease-in infinite"><path d="M186 60h20l8 48h-36z" fill="#06343B"/><circle cx="196" cy="52" r="19" fill="#00535E"/><path d="M160 108h72v20h-72z" fill="#FF7657"/></g></svg><h3>Sentenças e documentos estrangeiros</h3><p>Homologação no STJ, averbação de divórcio, apostilamento, carta rogatória e traslado de certidões.</p><b>Saiba mais</b></a>
+<a href="/inventario-internacional/" style="--c:#06343B;--t:#fff"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M60 104h148v106H60z" fill="#FBDDD3"/><path d="M208 104h40v106h-40z" fill="#E3AD9D"/><path d="M42 108L134 30l92 78z" fill="#FF7657"/><path d="M134 30h34l98 78h-40z" fill="#C9502F"/><path d="M114 146h40v64h-40z" fill="#00535E"/><path d="M76 126h26v26H76zM168 126h26v26h-26z" fill="#D5EBE8"/><g style="transform-origin:262px 40px;animation:nc-chave 5s ease-in-out infinite" fill="none" stroke="#fff" stroke-width="8"><circle cx="262" cy="40" r="17"/><path d="M262 57v62M262 98h17M262 116h17"/></g></svg><h3>Inventário e imóveis no Brasil</h3><p>Inventário de quem mora fora ou de estrangeiro com bens no Brasil, compra, venda e procurações.</p><b>Saiba mais</b></a>
+<a href="/nacionalidade-e-cidadania/" style="--c:#FF7657"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M150 40l98 18-24 150-98-18z" fill="#FBDDD3" style="transform-origin:140px 200px;animation:nc-pipa 7s ease-in-out infinite"/><rect x="84" y="28" width="128" height="178" rx="9" fill="#00535E"/><path d="M84 37a9 9 0 0 1 9-9h7v178h-7a9 9 0 0 1-9-9z" fill="#06343B"/><g fill="none" stroke="#D5EBE8" stroke-width="4"><circle cx="156" cy="98" r="34"/><ellipse cx="156" cy="98" rx="15" ry="34"/><path d="M122 98h68M127 80h58M127 116h58"/></g><path d="M126 160h60M138 176h36" stroke="#D5EBE8" stroke-width="6" stroke-linecap="round"/></svg><h3>Nacionalidade e registro civil</h3><p>Registro de filho nascido no exterior, passaporte, nome de casada, nacionalidade e retificações.</p><b>Saiba mais</b></a>
+<a href="/juizado-especial-civel-como-funciona/" style="--c:#FBDDD3"><svg viewBox="0 0 320 210" aria-hidden="true"><path d="M30 20h260v112H30z" fill="#06343B"/><g font-family="Instrument Sans,sans-serif" font-size="19" font-weight="600" fill="#fff"><text x="48" y="56">AMS para GRU</text><text x="48" y="86">LIS para REC</text><text x="48" y="116">MIA para CNF</text></g><g style="animation:nc-pisca 3s infinite"><path d="M192 38h82v24h-82z" fill="#FF7657"/><text x="233" y="56" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="16" font-weight="600" fill="#0B2529">Atrasado</text></g><path d="M192 68h82v24h-82zM192 98h82v24h-82z" fill="#00535E"/><g font-family="Instrument Sans,sans-serif" font-size="16" fill="#fff" text-anchor="middle"><text x="233" y="86">Previsto</text><text x="233" y="116">Previsto</text></g><g style="animation:nc-voa 7s ease-in-out infinite alternate"><path d="M104 184l92-20q22-4 26 3t-16 12l-92 20z" fill="#00535E"/><path d="M150 176l-34-26 14-3 48 23zM112 184l-16-20 11-2 20 16z" fill="#FF7657"/></g></svg><h3>Consumidor e Juizado Especial</h3><p>Voo atrasado ou cancelado, cobrança indevida, golpe do Pix e compras online não entregues.</p><b>Saiba mais</b></a>
+</div></section>
+<section><div class="w">
+<div class="topo"><h2>Do primeiro contato à solução, tudo online</h2></div>
+<div class="rota"><svg class="carta" viewBox="0 0 76 54" aria-hidden="true"><path d="M2 2h72v50H2z" fill="#FF7657"/><path d="M2 2l36 28L74 2" fill="#FBDDD3" stroke="#0B2529" stroke-width="2.5" stroke-linejoin="round"/><path d="M2 2h72v50H2z" fill="none" stroke="#0B2529" stroke-width="2.5"/></svg>
+<div><h3>Você me conta o caso</h3><p>Pelo WhatsApp ou e-mail, no seu horário. Pode mandar documentos e dúvidas por escrito.</p></div>
+<div><h3>Explico o caminho</h3><p>Digo quais são as opções (cartório, consulado ou Justiça), os documentos e os prazos, com proposta por escrito.</p></div>
+<div><h3>Acompanho até o fim</h3><p>Assinaturas digitais, procuração online e atualizações a cada etapa, sem você precisar viajar ao Brasil.</p></div>
+</div></div></section>
+<section class="voz"><div class="w">
+<div class="topo"><h2 style="font-size:clamp(28px,2.6vw,34px)!important">O que dizem os clientes</h2><a class="lk" href="https://www.google.com/search?q=Advogada+Internacional+Nathalia+Cortez">Ver todas as avaliações no Google</a></div>
+<div class="vz">
+<figure class="sobe"><blockquote>“Excelente profissional, tirou todas as minhas dúvidas…”</blockquote><figcaption><strong>Marjorie Menossi</strong>, avaliação no Google</figcaption></figure>
+<div><figure class="sobe"><blockquote lang="en">“Nathalia helped me with an international family matter…”</blockquote><figcaption><strong>Mauricio Scain</strong>, avaliação no Google</figcaption></figure>
+<figure class="sobe"><blockquote>“Bom atendimento, agilidade e boa explicação jurídica!”</blockquote><figcaption><strong>Denise Reis</strong>, avaliação no Google</figcaption></figure></div>
+</div></div></section>
+<section><div class="w">
+<div class="topo"><h2>Guias para quem mora fora</h2><a class="lk" href="/artigos/">Todos os artigos</a></div>
+<div class="art">
+<a href="/divorcio-consulado-ou-online/"><h3>Divórcio no consulado ou online: qual escolher</h3><span>As diferenças entre as duas vias para quem mora fora.</span><svg viewBox="0 0 48 24" width="48" aria-hidden="true"><path d="M0 12h44M34 2l11 10-11 10" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></a>
+<a href="/certidao-atualizada-morando-no-exterior/"><h3>Certidão atualizada morando no exterior</h3><span>Como pedir a segunda via sem viajar ao Brasil.</span><svg viewBox="0 0 48 24" width="48" aria-hidden="true"><path d="M0 12h44M34 2l11 10-11 10" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></a>
+<a href="/voo-atrasado-cancelado-indenizacao/"><h3>Voo atrasado ou cancelado: quando cabe indenização</h3><span>O que diz a lei e como funciona no Juizado Especial.</span><svg viewBox="0 0 48 24" width="48" aria-hidden="true"><path d="M0 12h44M34 2l11 10-11 10" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></a>
+</div></div></section>
+<section class="sobre"><div class="w">
+<div class="sb"><img class="sobe" loading="lazy" src="/wp-content/uploads/2026/12/nathalia-cortez-onu-genebra.jpg" width="480" height="535" alt="Nathalia Cortez na sede da ONU em Genebra">
+<div><h2>Sou brasileira, moro fora e sei o que é resolver o Brasil à distância</h2>
+<p>Sou advogada inscrita na OAB/SP, formada pelo Mackenzie, com mestrado (LLM) em Direitos Humanos e Governança Global pela Tilburg University. Passei pelo Ministério Público Federal e Estadual e hoje atendo, de Amsterdã, brasileiros e estrangeiros em questões de família, sucessões, documentos e nacionalidade.</p>
+<ul><li><strong>Direito</strong>, Universidade Presbiteriana Mackenzie</li><li><strong>LLM em Direitos Humanos</strong>, Tilburg University</li><li><strong>Fellowships</strong>, Cambridge, McGill e BIICL</li></ul>
+<a class="lk" href="/sobre/">Conheça minha trajetória</a></div></div>
+<div class="fotos">
+<figure style="--r:-3deg"><img loading="lazy" src="/wp-content/uploads/2026/12/nathalia-cortez-painel-world-lawyers-forum.jpg" width="480" height="480" alt="Nathalia Cortez no painel do World Lawyers Forum Europe"><figcaption>Painelista no 25º World Lawyers Forum Europe, Amsterdã, 2026</figcaption></figure>
+<figure style="--r:2deg"><img loading="lazy" src="/wp-content/uploads/2026/12/nathalia-cortez-reconhecimento-wlf-2026.jpg" width="480" height="853" alt="Placa de reconhecimento do World Lawyers Forum Europe 2026"><figcaption>Reconhecimento recebido no World Lawyers Forum Europe</figcaption></figure>
+<figure style="--r:-1.5deg"><img loading="lazy" src="/wp-content/uploads/2026/12/nathalia-cortez-certificados.jpg" width="414" height="414" alt="Nathalia Cortez com certificado em Washington, D.C."><figcaption>Certificação recebida em Washington, D.C.</figcaption></figure>
+</div></div></section>
+<section class="fim"><div class="w"><div><h2>Tem uma questão no Brasil e mora fora?</h2><p>Mande uma mensagem contando seu caso. Respondo em português, inglês ou espanhol.</p><a class="btn" href="https://wa.me/31615712044">Fale comigo no WhatsApp</a></div>
+<svg viewBox="0 0 340 250" aria-hidden="true"><g style="transform-box:view-box;transform-origin:170px 240px;animation:nc-pipa 8s ease-in-out infinite"><path d="M30 40h280v190H30z" fill="#FBDDD3"/><path d="M30 230l108-100h64l108 100z" fill="#F3BFAF"/><path d="M30 40l140 112L310 40z" fill="#FF7657"/><circle cx="170" cy="136" r="31" fill="#06343B"/><path d="M157 136l10 10 17-20" fill="none" stroke="#fff" stroke-width="5"/></g></svg></div></section>
+</div>
+<script>
+(function(){
+var C=[["Amsterdã", "Europe/Amsterdam", 492, 115], ["Lisboa", "Europe/Lisbon", 456, 160], ["Londres", "Europe/London", 480, 118], ["Berlim", "Europe/Berlin", 513, 115], ["Milão", "Europe/Rome", 504, 138], ["Nova York", "America/New_York", 284, 154], ["Toronto", "America/Toronto", 272, 144], ["Buenos Aires", "America/Argentina/Buenos_Aires", 321, 406], ["Dubai", "Asia/Dubai", 635, 206], ["Tóquio", "Asia/Tokyo", 859, 170], ["Sydney", "Australia/Sydney", 893, 404]],$=function(i){return document.getElementById(i)},atual=C[0],caixa=$('nc-cid');
+if(!caixa)return;
+function hora(z){return new Intl.DateTimeFormat('pt-BR',{hour:'2-digit',minute:'2-digit',timeZone:z}).format(new Date())}
+function fuso(z){var d=new Date();d.setSeconds(0,0);return Math.round((new Date(d.toLocaleString('en-US',{timeZone:z}))-new Date(d.toLocaleString('en-US',{timeZone:'America/Sao_Paulo'})))/36e5*2)/2}
+function relogio(){var f=fuso(atual[1]),n=Math.abs(f),h=String(n).replace('.',',')+(n===1?' hora':' horas');
+$('nc-n').textContent=atual[0];$('nc-h1').textContent=hora(atual[1]);$('nc-h2').textContent=hora('America/Sao_Paulo');
+$('nc-d').textContent=n===0?'Mesmo horário de Brasília. Escreva quando puder, no seu horário.':h+(f>0?' à frente':' atrás')+' de Brasília. Você escreve no seu horário e eu cuido do que precisa ser feito no Brasil.'}
+function escolhe(c){atual=c;var x=c[2],y=c[3],d='M349 369Q'+Math.round((349+x)/2-(x>600?0:30))+' '+Math.round(Math.min(369,y)-(x>600?120:-10))+' '+x+' '+y;
+if(c[0]==='Buenos Aires')d='M349 369Q290 360 321 406';
+var a=$('nc-arco'),n=a.cloneNode();n.setAttribute('d',d);a.replaceWith(n);$('nc-mov').setAttribute('path',d);
+['nc-p1','nc-p2'].forEach(function(i){$(i).setAttribute('cx',x);$(i).setAttribute('cy',y)});
+[].forEach.call(caixa.children,function(b,i){b.setAttribute('aria-pressed',C[i]===c)});relogio()}
+[].forEach.call(caixa.children,function(b,i){b.onclick=function(){escolhe(C[i])}});
+$('nc-hora').hidden=false;
+var meu=Intl.DateTimeFormat().resolvedOptions().timeZone;
+escolhe(C.filter(function(c){return c[1]===meu})[0]||C[0]);
+setInterval(relogio,15000);
+})();
+</script>
